@@ -1,0 +1,5 @@
+{
+  "name": "Sonic Arcade Wheel Game",
+  "description": "A dynamic wheel game where players can select a multiplier, place a bet, and spin the wheel to win rewards. The outcome of each spin is determined by the Gemini API, adding an element of intelligent chance.",
+  "requestFramePermissions": []
+}
